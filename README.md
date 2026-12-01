@@ -17,7 +17,7 @@
 <br>
 
 > # 🔥 Currently collected: 
-> ## 📊 [ 158 Nouns ] • [ 236 Verbs ] • [ 157 Adjectives ]
+> ## 📊 [ 158 Nouns ] • [ 237 Verbs ] • [ 158 Adjectives ]
 > Contribute to update this permanent list by sharing the tricky traps 🪤 you encountered.
 
 * Standard textbooks only teach you regular words.<br>

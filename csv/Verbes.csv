@@ -14,7 +14,7 @@ assume	,	supposer	,	présumer	,	spéculer	,		,		,		,		,		,		,		,
 astonish	,	étonner	,	surprendre	,	impressionner	,	émerveiller	,	subjuguer	,		,		,		,		,		,		
 attack	,	attaquer	,	agresser	,	assaillir	,		,		,		,		,		,		,		,		
 attract	,	attirer	,	captiver	,	séduire	,	charmer	,	affriander	,		,		,		,		,		,		
-avoid	,	éviter	,	esquiver	,	éluder	,	circonvenir	,	fuir	,	contourner	,		,		,		,		,		
+avoid	,	éviter	,	esquiver	,	éluder	,	circonvenir	,	contourner	,		,		,		,		,		,		
 beat	,	battre	,	rosser	,	frapper	,	vaincre	,		,		,		,		,		,		,		
 beg	,	mendier	,	quémander	,	mendigoter	,		,		,		,		,		,		,		,		• mendigoter: slightly negative
 belittle	,	rabaisser	,	débiner	,		,		,		,		,		,		,		,		,		
@@ -32,22 +32,23 @@ catch	,	attraper	,	saisir	,	choper	,	pogner	,	empoigner	,		,		,		,		,		,		• ch
 cause	,	causer	,	provoquer	,	entraîner	,	déclencher	,	occasionner	,	engendrer	,	induire	,		,		,		,		
 cheat	,	tricher	,	prévariquer	,		,		,		,		,		,		,		,		,		
 chop	,	couper	,	découper	,	hacher	,	émincer	,	trancher	,	scier	,	fendre	,	inciser	,	écharper	,		,		• inciser: mainly in medical and some industrial domains.
-clarify	,	clarifier	,	éclaircir	,		,		,		,		,		,		,		,		,		
 claim	,	réclamer	,	revendiquer	,		,		,		,		,		,		,		,		,		
+clarify	,	clarifier	,	éclaircir	,		,		,		,		,		,		,		,		,		
+classify	,	classer	,	sérier	,		,		,		,		,		,		,		,		,		
 climb	,	grimper	,	escalader	,	gravir	,	ascensionner	,		,		,		,		,		,		,		• grimper: climb trees • ascensionner: high-altitude mountaineering
 collect	,	collecter	,	recueillir	,	rassembler	,	accumuler	,	entasser	,		,		,		,		,		,		
 comfort	,	réconforter	,	consoler	,	soulager	,	apaiser	,		,		,		,		,		,		,		
 compensate	,	compenser	,	dédommager	,		,		,		,		,		,		,		,		,		• dédommager + personnes
 compete	,	rivaliser	,	concourir	,		,		,		,		,		,		,		,		,		
 compromise	,	faire des compromis	,	transiger	,	concéder	,	céder	,		,		,		,		,		,		,		
+condemn	,	condamner	,	dénoncer	,	désapprouver	,		,		,		,		,		,		,		,		
 confide	,	se confier à	,	se livrer à	,	s’épancher auprès de	,		,		,		,		,		,		,		,		
 confront	,	affronter	,	braver	,		,		,		,		,		,		,		,		,		
-condemn	,	condamner	,	dénoncer	,	désapprouver	,		,		,		,		,		,		,		,		
 conquer	,	conquérir	,	vaincre	,	soumettre	,	assujettir	,	triompher	,		,		,		,		,		,		
 consider	,	considérer	,	réfléchir	,	envisager	,	examiner	,		,		,		,		,		,		,		
 conspire	,	conspirer	,	manigancer	,	comploter	,		,		,		,		,		,		,		,		• manigancer: informal
-contest	,	contester	,	remettre en question	,	récuser	,		,		,		,		,		,		,		,		• récuser: mainly for laws
 contain	,	contenir	,	renfermer	,	englober	,		,		,		,		,		,		,		,		
+contest	,	contester	,	remettre en question	,	récuser	,		,		,		,		,		,		,		,		• récuser: mainly for laws
 contradict	,	contredire	,	réfuter	,	démentir	,		,		,		,		,		,		,		,		
 cross	,	traverser	,	franchir	,	enjamber	,		,		,		,		,		,		,		,		• enjamber: for small obstacles
 crush	,	écraser	,	broyer	,	piler	,	écrabouiller	,		,		,		,		,		,		,		
@@ -79,11 +80,14 @@ drag	,	traîner	,	trimbaler	,		,		,		,		,		,		,		,		,		• trimbaler: informal
 drill	,	percer	,	perforer	,	forer	,		,		,		,		,		,		,		,		• forer: specifically for the use of drilling machinery, like drilling for oil / tunnels
 eat	,	manger	,	bouffer	,	s’alimenter	,		,		,		,		,		,		,		,		
 elaborate	,	élaborer	,	confectionner	,		,		,		,		,		,		,		,		,		• élaborer: abstract plan • confectionner: physical craft
+eliminate	,	éliminer	,	enlever	,		,		,		,		,		,		,		,		,		
 elucidate	,	élucider	,	cerner	,	éclaircir	,		,		,		,		,		,		,		,		
+emphasize	,	souligner	,	accentuer	,	mettre l’accent sur	,	mettre en relief	,		,		,		,		,		,		,		
 encourage	,	encourager	,	exhorter	,		,		,		,		,		,		,		,		,		
 encroach	,	empiéter	,	s’emparer	,	s’approprier	,		,		,		,		,		,		,		,		
 eradicate	,	éradiquer	,	déraciner	,	extirper	,	purger	,		,		,		,		,		,		,		
-escape	,	s’echapper	,	fuir	,	déguerpir	,	détaler	,		,		,		,		,		,		,		
+erase	,	effacer	,	supprimer	,	désencombrer	,	rayer	,		,		,		,		,		,		,		
+escape	,	s’echapper	,	fuir	,	s’évader	,	détaler	,	déguerpir	,	s'esbigner	,		,		,		,		,		• s'esbigner: informal
 establish	,	établir	,	fonder	,	instaurer	,		,		,		,		,		,		,		,		
 estimate	,	estimer	,	évaluer	,	supputer	,	conjecturer	,		,		,		,		,		,		,		
 evict	,	expulser	,	chasser	,	déloger	,	évincer	,	écarter	,	exclure	,	bannir	,	destituer	,		,		,		
@@ -95,17 +99,17 @@ ferment	,	fermenter	,	cuver	,		,		,		,		,		,		,		,		,		• cuver: only for wine 
 fill	,	remplir	,	fourrer	,	farcir	,	bourrer	,		,		,		,		,		,		,		• farcir: for cooking procedure
 finish	,	finir	,	terminer	,	achever	,	clore	,		,		,		,		,		,		,		
 flatter	,	flatter	,	louanger	,	aduler	,	caresser dans le sens du poil	,		,		,		,		,		,		,		
-force	,	forcer	,	obliger	,	contraindre	,	imposer	,	opprimer	,		,		,		,		,		,		
 forbid	,	interdire	,	défendre	,	proscrire	,		,		,		,		,		,		,		,		
+force	,	forcer	,	obliger	,	contraindre	,	imposer	,	opprimer	,		,		,		,		,		,		
 freeze	,	congeler	,	figer	,		,		,		,		,		,		,		,		,		• figer: does not require below 0 degree
 give up	,	abandonner	,	renoncer	,	céder	,	plaquer	,	abdiquer	,		,		,		,		,		,		
 glimpse	,	entrevoir	,	apercevoir	,		,		,		,		,		,		,		,		,		
 grant	,	accorder	,	décerner	,	conférer	,		,		,		,		,		,		,		,		
 grow	,	grandir	,	croître	,	grossir	,	cultiver	,		,		,		,		,		,		,		• cultiver: mainly for plants
 guarantee	,	garantir	,	assurer	,	gager	,		,		,		,		,		,		,		,		
+handle	,	gérer	,	se débrouiller	,	traiter	,	manier	,		,		,		,		,		,		,		
 harm	,	nuire	,	léser	,	porter préjudice à	,		,		,		,		,		,		,		,		
 hate	,	détester	,	haïr	,	exécrer	,	abhorrer	,	abominer	,		,		,		,		,		,		• abominer: rare C2 level word
-handle	,	gérer	,	se débrouiller	,	traiter	,	manier	,		,		,		,		,		,		,		
 hear	,	entendre	,	ouïr	,		,		,		,		,		,		,		,		,		
 help	,	aider	,	seconder	,		,		,		,		,		,		,		,		,		
 hide	,	cacher	,	masquer	,	planquer	,	dissimuler	,	voiler	,	receler	,	celer	,		,		,		,		
@@ -118,7 +122,6 @@ inform	,	informer	,	notifier	,	aviser	,	renseigner	,		,		,		,		,		,		,
 insinuate	,	insinuer	,	sous-entendre	,	alluder à	,	laisser entendre	,		,		,		,		,		,		,		
 insult	,	insulter	,	injurier	,		,		,		,		,		,		,		,		,		
 interfere	,	interférer	,	intervenir	,	s’immiscer	,	s’ingérer	,	fourrer son nez dans	,		,		,		,		,		,		• s’ingérer: for politics
-invincible	,	invincible	,	imbattable	,	inexpugnable	,		,		,		,		,		,		,		,		
 invite	,	inviter	,	convier	,		,		,		,		,		,		,		,		,		
 jump	,	sauter	,	sautiller	,		,		,		,		,		,		,		,		,		• sautiller: small jump
 lambaste	,	fulminer	,	fustiger	,	flageller	,	invectiver	,	éreinter	,	vitupérer	,	pilonner	,		,		,		,		
@@ -137,58 +140,57 @@ monitor	,	surveiller	,	observer	,	pister	,	guetter	,	épier	,		,		,		,		,		,
 monopolize	,	monopoliser	,	privatiser	,	accaparer	,		,		,		,		,		,		,		,		
 move	,	bouger	,	se déplacer	,	transférer	,	remuer	,	se mouvoir	,		,		,		,		,		,		
 negotiate	,	négocier	,	parlementer	,		,		,		,		,		,		,		,		,		• parlementer: negotiates during conflicts, wars, or stalemates
-open	,	ouvrir	,	dévoiler	,	entrouvrir	,	déballer	,	entamer	,	inaugurer	,		,		,		,		,		
 obey	,	obéir	,	se conformer	,	se plier	,	se soumettre	,	obtempérer	,		,		,		,		,		,		• extra: s’en tenir à quelque chose • obtempérer: official expression
 obscure	,	obscurcir	,	occulter	,	voiler	,	estomper	,		,		,		,		,		,		,		
 obtain	,	obtenir	,	acquérir	,	décrocher	,		,		,		,		,		,		,		,		
+open	,	ouvrir	,	dévoiler	,	entrouvrir	,	déballer	,	entamer	,	inaugurer	,		,		,		,		,		
 order	,	commander	,	ordonner	,	sommer	,		,		,		,		,		,		,		,		• sommer: for laws
 panic	,	paniquer	,	s’affoler	,	perdre son sang-froid	,		,		,		,		,		,		,		,		
-postpone	,	reporter	,	repousser	,	atermoyer	,	lanterner	,	tergiverser	,	temporiser	,	décaler	,	différer	,	ajourner	,		,	surseoir	• surseoir: for laws
+postpone	,	reporter	,	repousser	,	atermoyer	,	lanterner	,	tergiverser	,	temporiser	,	décaler	,	différer	,	ajourner	,	surseoir	,		• surseoir: for laws
 predict	,	prédire	,	anticiper	,	prévoir	,	présager	,		,		,		,		,		,		,		
-prevent	,	empêcher	,	arrêter	,	entraver	,	brider	,	parer	,	contrarier	,	contrecarrer	,	faire obstacle à	,		,		,		
+prevent	,	empêcher	,	arrêter	,	contrarier	,	faire obstacle à	,	entraver	,	brider	,	contrecarrer	,	parer	,	obvier	,		,		
+proclaim	,	proclamer	,	clamer	,	promulguer	,		,		,		,		,		,		,		,		
 promise	,	promettre	,	entreprendre	,	jurer	,	s’engager à	,		,		,		,		,		,		,		
 protest	,	protester	,	s’opposer	,	s’indigner	,	se rebeller	,	se cabrer	,	s’insurger	,		,		,		,		,		
 prove	,	prouver	,	confirmer	,	attester	,	corroborer	,		,		,		,		,		,		,		
 punish	,	punir	,	pénaliser	,	sancionner	,	châtier	,		,		,		,		,		,		,		
-recount	,	raconter	,	narrer	,	relater	,	retracer	,	chroniquer	,		,		,		,		,		,		
-reduce	,	réduire	,	diminuer	,		,		,		,		,		,		,		,		,		
-relax	,	se détendre	,	se relaxer	,	se délasser	,		,		,		,		,		,		,		,		
-eliminate	,	éliminer	,	enlever	,		,		,		,		,		,		,		,		,		
-emphasize	,	souligner	,	accentuer	,	mettre l’accent sur	,	mettre en relief	,		,		,		,		,		,		,		
-erase	,	effacer	,	supprimer	,	désencombrer	,	rayer	,		,		,		,		,		,		,		
-proclaim	,	proclamer	,	clamer	,	promulguer	,		,		,		,		,		,		,		,		
 quench	,	étancher	,	assouvir	,		,		,		,		,		,		,		,		,		• assouvir sa faim: not "quench one’s hunger", instead, "stave off one’s hunger"
 ratify	,	entériner	,	valider	,	signer	,	approuver	,	homologuer	,		,		,		,		,		,		
+rave	,	divaguer	,	délirer	,	radoter	,	extravaguer	,		,		,		,		,		,		,		
 reason	,	raisonner	,	déduire	,	inférer	,	extrapoler	,		,		,		,		,		,		,		
 record	,	enregistrer	,	consigner	,		,		,		,		,		,		,		,		,		
+recount	,	raconter	,	narrer	,	relater	,	retracer	,	chroniquer	,		,		,		,		,		,		
+reduce	,	réduire	,	diminuer	,		,		,		,		,		,		,		,		,		
 refuse	,	refuser	,	décliner	,	rejeter	,	nier	,	répudier	,	débouter	,		,		,		,		,		• débouter: for laws
-release	,	libérer	,	affranchir	,		,		,		,		,		,		,		,		,		• affranchir: formal expression for specific domains
 reiterate	,	réitérer	,	réaffirmer	,	rabâcher	,		,		,		,		,		,		,		,		
+relax	,	se détendre	,	se relaxer	,	se délasser	,		,		,		,		,		,		,		,		
+release	,	libérer	,	affranchir	,		,		,		,		,		,		,		,		,		• affranchir: formal expression for specific domains
 resound	,	retentir	,	résonner	,		,		,		,		,		,		,		,		,		
 restrain	,	retenir	,	freiner	,	s’abstenir	,	restreindre	,	réprimer	,	inhiber	,	enrayer	,	juguler	,		,		,		
 return	,	rendre	,	restituer	,		,		,		,		,		,		,		,		,		
 roam	,	vagabonder	,	errer	,	rôder	,		,		,		,		,		,		,		,		• rôder: sneaky
 rush	,	se précipiter	,	foncer	,	s’élancer	,	se ruer	,		,		,		,		,		,		,		
 satirize	,	satiriser	,	se moquer de	,	ridiculiser	,	parodier	,	tourner en dérision	,	narguer	,	railler	,	se gausser de	,		,		,		
-satisfy	,	satisfaire	,	subvenir à	,	combler	,		,		,		,		,		,		,		,		
+satisfy	,	satisfaire	,	subvenir à	,	combler	,		,		,		,		,		,		,		,		• subvenir à: only used for satisfying the needs of living
 save (lives)	,	sauver	,	secourir	,		,		,		,		,		,		,		,		,		
 save (money)	,	économiser	,	épargner	,	ménager	,		,		,		,		,		,		,		,		• ménager: health, emotions, resources, etc
-scare	,	effrayer	,	faire	,	épouvanter	,	effaroucher	,		,		,		,		,		,		,		• faire flipper: informal
+scare	,	effrayer	,	faire peur à	,	épouvanter	,	effaroucher	,		,		,		,		,		,		,		• faire flipper: informal
 scatter	,	disperser	,	éparpiller	,		,		,		,		,		,		,		,		,		
-search	,	rechercher	,	chercher	,	fouiller	,	fureter	,		,		,		,		,		,		,		
 scold	,	gronder	,	enguirlander	,	réprimander	,	gourmander	,	tancer	,	admonester	,		,		,		,		,		• gourmander & tancer: very rare in modern French • admonester: only in certain domains
 scratch	,	se gratter	,	griffer	,	érafler	,		,		,		,		,		,		,		,		
 sculpt	,	sculpter	,	tailler	,	façonner	,	ciseler	,		,		,		,		,		,		,		
+search	,	rechercher	,	chercher	,	fouiller	,	fureter	,		,		,		,		,		,		,		
 see	,	voir	,	apercevoir	,	distinguer	,		,		,		,		,		,		,		,		
 send	,	envoyer	,	expédier	,	transporter	,	acheminer	,		,		,		,		,		,		,		
 shake	,	secouer	,	agiter	,	vaciller	,	ébranler	,		,		,		,		,		,		,		• ébranler: emotionally
 sharpen	,	aiguiser	,	affûter	,		,		,		,		,		,		,		,		,		
 shine	,	briller	,	luire	,	scintiller	,	étinceler	,	rayonner	,		,		,		,		,		,		
+shirk	,	se dérober	,	se défausser	,		,		,		,		,		,		,		,		,		
 shiver	,	frissonner	,	grelotter	,	tressaillir	,		,		,		,		,		,		,		,		• frissonner: due to the cold / strong emotion • grelotter: due to the extreme cold • tressaillir: due to a sudden event / shock
 shock	,	choquer	,	stupéfier	,	ahurir	,	abasourdir	,	sidérer	,	méduser	,	consterner	,		,		,		,		• consterner: dismay
 shorten	,	raccourcir	,	abréger	,		,		,		,		,		,		,		,		,		• abréger: simplify
 show	,	montrer	,	exhiber	,	afficher	,	dévoiler	,		,		,		,		,		,		,		
-slander	,	calomnier	,	diffamer	,	salir	,		,		,		,		,		,		,		,		
+slander	,	calomnier	,	diffamer	,	salir	,	dauber	,		,		,		,		,		,		,		
 sleep	,	dormir	,	somnoler	,	roupiller	,	pioncer	,		,		,		,		,		,		,		
 smash	,	fracasser	,	défoncer	,	broyer	,		,		,		,		,		,		,		,		
 smear (physically)	,	étaler	,	tartiner	,	enduire	,		,		,		,		,		,		,		,		
@@ -201,8 +203,8 @@ stammer	,	balbutier	,	bafouiller	,	bredouiller	,	bégayer	,		,		,		,		,		,		,
 start	,	commencer	,	démarrer	,	amorcer	,	instaurer	,	entamer	,		,		,		,		,		,		• entamer: has the meaning of damage (confidence, determination)
 state	,	formuler	,	énoncer	,		,		,		,		,		,		,		,		,		
 stipulate	,	stipuler	,	énoncer	,	édicter	,	prévoir	,		,		,		,		,		,		,		
-strive	,	s’efforcer	,	persévérer	,	s’obstiner	,	s’acharner	,		,		,		,		,		,		,		
-stroll	,	se promener	,	se balader	,	déambuler	,	flâner	,		,		,		,		,		,		,		
+strive	,	s’efforcer	,	persévérer	,	s’obstiner	,	se démener	,	s’acharner	,	piocher	,	se décarcasser	,	s’évertuer	,	s’escrimer	,		,		• piocher: informal
+stroll	,	se promener	,	se balader	,	déambuler	,	flâner	,	s'épivarder	,		,		,		,		,		,		• s'épivarder: Canadian French
 struggle	,	lutter	,	ramer	,	peiner	,	se débattre	,	se démener	,		,		,		,		,		,		
 stumble	,	trébucher	,	buter	,	faire un faux pas	,	chopper	,		,		,		,		,		,		,		
 stun	,	étourdir	,	assommer	,		,		,		,		,		,		,		,		,		
@@ -224,12 +226,11 @@ tolerate	,	tolérer	,	supporter	,	endurer	,	passer sur	,		,		,		,		,		,		,
 torture	,	torturer	,	mutiler	,		,		,		,		,		,		,		,		,		
 tremble	,	trembler	,	frémir	,	grelotter	,		,		,		,		,		,		,		,		
 try	,	essayer	,	tenter	,	tâcher	,		,		,		,		,		,		,		,		
-rave	,	divaguer	,	délirer	,	radoter	,	extravaguer	,		,		,		,		,		,		,		
 violate	,	violer	,	enfreindre	,	déroger à	,	transgresser	,	outrepasser	,		,		,		,		,		,		• déroger à: make an exception just this once
 vomit	,	vomir	,	dégueuler	,		,		,		,		,		,		,		,		,		• dégueuler: informal
 waste	,	gaspiller	,	dilapider	,	dissiper	,	gâcher	,	claquer de l’argent	,		,		,		,		,		,		
 weaken	,	affaiblir	,	saper	,	éroder	,	ébranler	,	compromettre	,		,		,		,		,		,		• compromettre: not the same meaning of "compromise" in English
-work	,	travailler	,	bosser	,	trimer	,	turbiner	,		,		,		,		,		,		,		
+work	,	travailler	,	bosser	,	trimer	,	turbiner	,		,		,		,		,		,		,		• bosser & trimer & turbiner: informal
 worry	,	s’inquiéter	,	se tourmenter	,	redouter	,	se faire du soucis	,		,		,		,		,		,		,		
 worsen	,	empirer	,	aggraver	,	dégrader	,	détériorer	,	altérer	,	dégénérer	,	rétrograder	,	s’envenimer	,		,		,		
 yell	,	hurler	,	brailler	,	gueuler	,	s’égosiller	,		,		,		,		,		,		,		

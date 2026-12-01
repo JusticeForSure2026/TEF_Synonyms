@@ -23,8 +23,8 @@ cold	,	froid / froide	,	glacial / glaciale	,	frisquet / frisquette	,		,		,		,		,
 combative	,	combatif / combative	,	bagarreur / bagarreuse	,	querelleur / querelleuse	,	truculent / truculente	,	mordant / mordante	,	belliqueux / belliqueuse	,		,		,		,		,		
 comfortable	,	confortable	,	douillet / douillette	,		,		,		,		,		,		,		,		,		
 competent	,	compétent / compétente	,	habile	,		,		,		,		,		,		,		,		,		
-complex	,	complexe	,	compliqué / compliquée	,	élaboré / élaborée	,		,		,		,		,		,		,		,		
-complicated	,	compliqué / compliquée	,	complexe	,	embrouillé / embrouillée	,	inextricable	,		,		,		,		,		,		,		• inextricable: too complex, unsolvable
+complex	,	complexe	,	élaboré / élaborée	,		,		,		,		,		,		,		,		,		
+complicated	,	compliqué / compliquée	,	embrouillé / embrouillée	,	inextricable	,		,		,		,		,		,		,		,		• inextricable: too complex, unsolvable
 concave	,	concave	,	creusé / creusée	,		,		,		,		,		,		,		,		,		
 convincing	,	convaincant / convaincante	,	probant / probante	,		,		,		,		,		,		,		,		,		• probant / probante: for legal, scientific, or academic reports, not for people
 crazy	,	fou / folle	,	dingue	,		,		,		,		,		,		,		,		,		
@@ -61,9 +61,9 @@ furious	,	furieux / furieuse	,	enragé / enragée	,	furibond / furibonde	,		,		,
 generous	,	généreux / généreuse	,	bienveillant / bienveillante	,		,		,		,		,		,		,		,		,		
 greedy	,	cupide	,	avide	,	rapace	,		,		,		,		,		,		,		,		
 grumpy	,	grincheux / grincheuse	,	coléreux / coléreuse	,	lunatique	,	irascible	,		,		,		,		,		,		,		
-harmful	,	nocif / nocive	,	nuisible	,	néfaste	,	préjudiciable	,		,		,		,		,		,		,		
 happy	,	heureux / heureuse	,	content / contente	,	enchanté / enchantée	,	joyeux / joyeuse	,	ravi / ravie	,	réjoui / réjouie	,	comblé / comblée	,	refait / refaite	,		,		,		
 hardworking	,	travailleur / travailleuse	,	studieux / studieuse	,	appliqué / appliquée	,	bosseur / bosseuse	,	assidu / assidue	,	acharné / acharnée	,	diligent / diligente	,	industrieux / industrieuse	,		,		,		
+harmful	,	nocif / nocive	,	nuisible	,	néfaste	,	préjudiciable	,		,		,		,		,		,		,		
 hasty	,	précipité / précipitée	,	à la hâte	,	hâtif / hâtive	,	bâclé / bâclée	,		,		,		,		,		,		,		
 healthy	,	sain / saine	,	salutaire	,		,		,		,		,		,		,		,		,		• Interchangeable when describing exercises / sports / rest / fresh air / lifestyle, not food / people / bodies
 heavy	,	lourd / lourde	,	pesant / pesante	,		,		,		,		,		,		,		,		,		
@@ -76,6 +76,7 @@ incompetent	,	incompétent / incompétente	,	nul / nulle	,	incapable	,	impuissan
 inevitable	,	inévitable	,	incontournable	,	inéluctable	,		,		,		,		,		,		,		,		
 innovative	,	innovant / innovante	,	novateur / novatrice	,	créatif / créative	,		,		,		,		,		,		,		,		
 interesting	,	intéressant / intéressante	,	fascinant / fascinante	,	captivant / captivante	,	passionnant / passionnante	,		,		,		,		,		,		,		
+invincible	,	invincible	,	imbattable	,	inexpugnable	,		,		,		,		,		,		,		,		
 large	,	grand / grande	,	énorme	,	immense	,	colossal / colossale	,	démesuré / démesurée	,		,		,		,		,		,		
 lenient	,	indulgent / indulgente	,	clément / clémente	,	magnanime	,		,		,		,		,		,		,		,		
 light	,	léger / légère	,	faible	,		,		,		,		,		,		,		,		,		
@@ -106,8 +107,8 @@ reckless	,	téméraire	,	irréfléchi / irréfléchie	,		,		,		,		,		,		,		,		,
 relevant	,	pertinent / pertinente	,	approprié / appropriée	,	judicieux / judicieuse	,		,		,		,		,		,		,		,		
 restricting	,	restreindre	,	contraignant / contraignante	,		,		,		,		,		,		,		,		,		
 ridiculous	,	ridicule	,	absurde	,	insensé / insensée	,	risible	,	abracadabrant / abracadabrante	,		,		,		,		,		,		
-sad	,	triste	,	malheureux / malheureuse	,	effondré / effondrée	,	avoir le cœur brisé	,	inconsolable	,	désespéré / désespérée	,	anéanti / anéantie	,		,		,		,		
 ruthless	,	impitoyable	,	implacable	,	inexorable	,		,		,		,		,		,		,		,		
+sad	,	triste	,	malheureux / malheureuse	,	effondré / effondrée	,	avoir le cœur brisé	,	inconsolable	,	désespéré / désespérée	,	anéanti / anéantie	,		,		,		,		
 sceptical	,	sceptique	,	incrédule	,	dubitatif / dubitative	,		,		,		,		,		,		,		,		
 shameless	,	impudent / impudente	,	effronté / effrontée	,	éhonté / éhontée	,	cynique	,		,		,		,		,		,		,		
 sharp	,	tranchant / tranchante	,	pointu / pointue	,	aigu / aiguë	,	affilé / affilée	,	vif / vive	,	acéré / acérée	,		,		,		,		,		• tranchant / tranchante: physically • aigu / aiguë: pain • vif / vive & acéré / acérée: abstract expression
@@ -123,13 +124,13 @@ sticky	,	gluant / gluante	,	collant / collante	,	visqueux / visqueuse	,	poisseux
 stingy	,	avare	,	radin / radine	,	pingre	,	mesquin / mesquine	,	parcimonieux / parcimonieuse	,		,		,		,		,		,		
 stinky	,	puant / puante	,	malodorant / malodorante	,	nauséabond / nauséabonde	,	fétide	,	pestilentiel / pestilentielle	,		,		,		,		,		,		
 strange	,	bizarre	,	excentrique	,	grotesque	,	loufoque	,	farfelu / farfelue	,	saugrenu / saugrenue	,		,		,		,		,		• loufoque: informal
+strong	,	fort / forte	,	puissant / puissante	,	costaud / costaude	,	balèze	,	robuste	,	herculéen / herculéenne	,		,		,		,		,		• balèze: informal
 stubborn	,	têtu / têtue	,	obstiné / obstinée	,	entêté / entêtée	,	buté / butée	,		,		,		,		,		,		,		
 stupid	,	stupide	,	bête	,	sot / sotte	,	insensé / insensée	,	crasse	,		,		,		,		,		,		• crasse: ignorance crasse
-strong	,	fort / forte	,	puissant / puissante	,	costaud / costaude	,	balèze	,	robuste	,	herculéen / herculéenne	,		,		,		,		,		• balèze: informal
-sudden	,	soudain / soudaine	,	brusque	,	subit	,	fulgurant / fulgurante	,	foudroyant / foudroyante	,		,		,		,		,		,		
-sustainable	,	durable	,	pérenne	,	stable	,		,		,		,		,		,		,		,		
 substantial	,	substantiel / substantielle	,	appréciable	,	conséquent / conséquente	,		,		,		,		,		,		,		,		
+sudden	,	soudain / soudaine	,	brusque	,	subit	,	fulgurant / fulgurante	,	foudroyant / foudroyante	,		,		,		,		,		,		
 suspicious	,	méfiant / méfiante	,	soupçonneux / soupçonneuse	,	paranoïaque	,		,		,		,		,		,		,		,		
+sustainable	,	durable	,	pérenne	,	stable	,		,		,		,		,		,		,		,		
 swollen	,	gonflé / gonflée	,	enflé / enflée	,	boursouflé / boursouflée	,	tuméfié / tuméfiée	,		,		,		,		,		,		,		• boursouflé / boursouflée & tuméfié / tuméfiée: mainly for medical
 temporary	,	temporaire	,	intérimaire	,		,		,		,		,		,		,		,		,		
 thin	,	mince	,	fin / fine	,	maigre	,	svelte	,	élancé / élancée	,	fluet / fluette	,	délié / déliée	,		,		,		,		• all can be used to describe people, but délié / déliée not for whole body • fluet / fluette: skinny and weak
@@ -140,18 +141,18 @@ transparent	,	transparent / transparente	,	diaphane	,		,		,		,		,		,		,		,		,
 tricky	,	épineux / épineuse	,	coriace	,	ardu / ardue	,		,		,		,		,		,		,		,		
 trivial	,	anodin / anodine	,	insignifiant / insignifiante	,	futile	,	dérisoire	,		,		,		,		,		,		,		• trivial / triviale: not the same meaning of "trivial" in English • "futile" in French means superficial, not "useless"
 ugly	,	laid / laide	,	moche	,		,		,		,		,		,		,		,		,		
-unfaithful	,	infidèle	,	coureur / coureuse	,	inconstant / inconstante	,	volage	,	libertin / libertine	,		,		,		,		,		,		
-unstable	,	instable	,	erratique	,		,		,		,		,		,		,		,		,		• erratique: usually not used for describing physical states
-upset	,	bouleversé / bouleversée	,	contrarié / contrariée	,		,		,		,		,		,		,		,		,		
 unacceptable	,	inacceptable	,	insupportable	,	inadmissible	,	intolérable	,	scandaleux / scandaleuse	,	révoltant / révoltante	,	indigne	,	insoutenable	,	odieux / odieuse	,		,		
 unbelievable	,	incroyable	,	inimaginable	,	impensable	,	invraisemblable	,	impensable	,	inconcevable	,		,		,		,		,		• impensable: has the meaning of "unacceptable" • inconcevable: mostly negative
 uncompromising	,	intransigeant / intransigeante	,	intraitable	,	péremptoire	,	dogmatique	,		,		,		,		,		,		,		
 unexpected	,	inattendu / inattendue	,	imprévu / imprévue	,	imprévisible	,		,		,		,		,		,		,		,		
+unfaithful	,	infidèle	,	coureur / coureuse	,	inconstant / inconstante	,	volage	,	libertin / libertine	,		,		,		,		,		,		
+unstable	,	instable	,	erratique	,		,		,		,		,		,		,		,		,		• erratique: usually not used for describing physical states
+upset	,	bouleversé / bouleversée	,	contrarié / contrariée	,		,		,		,		,		,		,		,		,		
 urgent	,	urgent / urgente	,	pressant / pressante	,	impératif / impérative	,	imminent / imminente	,		,		,		,		,		,		,		
 useless	,	inutile	,	inefficace	,	vain / vaine	,	stérile	,		,		,		,		,		,		,		
 vain	,	vaniteux / vaniteuse	,	frivole	,		,		,		,		,		,		,		,		,		
-voluble	,	volubile	,	loquace	,		,		,		,		,		,		,		,		,		
 visible	,	visible	,	apparent / apparente	,	manifeste	,		,		,		,		,		,		,		,		
+voluble	,	volubile	,	loquace	,		,		,		,		,		,		,		,		,		
 weak	,	faible	,	fragile	,	frêle	,	chétif / chétive	,		,		,		,		,		,		,		
 wide	,	large	,	vaste	,		,		,		,		,		,		,		,		,		
 wrong	,	faux / fausse	,	erroné / erronée	,		,		,		,		,		,		,		,		,		
