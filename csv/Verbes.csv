@@ -53,7 +53,7 @@ contest	,	contester	,	remettre en question	,	récuser	,		,		,		,		,		,		,		,		�
 contradict	,	contredire	,	réfuter	,	démentir	,		,		,		,		,		,		,		,		
 cross	,	traverser	,	franchir	,	enjamber	,		,		,		,		,		,		,		,		• enjamber: for small obstacles
 crush	,	écraser	,	broyer	,	piler	,	écrabouiller	,		,		,		,		,		,		,		
-damage	,	endommager	,	abîmer	,	vandaliser	,	bousiller	,	détraquer	,		,		,		,		,		,		
+damage	,	endommager	,	abîmer	,	vandaliser	,	bousiller	,	détraquer	,	saccager	,		,		,		,		,		
 debunk	,	discréditer	,	déculotter	,	démystifier	,		,		,		,		,		,		,		,		
 deceive	,	tromper	,	duper	,	embobiner	,	berner	,	leurrer	,	mystifier	,	blouser	,		,		,		,		• blouser: informal
 decimate	,	décimer	,	exterminer	,	ravager	,		,		,		,		,		,		,		,		
@@ -65,7 +65,7 @@ demolish	,	démolir	,	raser	,	démanteler	,	saccager	,		,		,		,		,		,		,
 denigrate	,	dénigrer	,	décrier	,	vilipender	,	stigmatiser	,	humilier	,	traîner dans la boue	,		,		,		,		,		
 deprive	,	priver	,	ôter	,	déposséder	,	spolier															
 descend	,	descendre	,	dévaler	,	dégringoler	,																
-desecrate	,	profaner	,	souiller	,	ternir	,	violenter	,	saccager	,	blasphémer	,		,		,		,		,		• blasphémer: only for religions
+desecrate	,	profaner	,	souiller	,	ternir	,	violenter	,	blasphémer	,		,		,		,		,		,		• blasphémer: only for religions
 desire	,	désirer	,	avoir envie de	,	aspirer	,	convoiter	,	ambitionner	,		,		,		,		,		,		
 despise	,	mépriser	,	dédaigner	,		,		,		,		,		,		,		,		,		
 destroy	,	détruire	,	dévaster	,	ruiner	,	oblitérer	,	anéantir	,	annihiler	,		,		,		,		,		
@@ -154,7 +154,7 @@ postpone	,	reporter	,	repousser	,	atermoyer	,	lanterner	,	tergiverser	,	temporis
 predict	,	prédire	,	anticiper	,	prévoir	,	présager	,		,		,		,		,		,		,		
 prevent	,	empêcher	,	arrêter	,	contrarier	,	faire obstacle à	,	entraver	,	brider	,	contrecarrer	,	parer	,	obvier	,		,		
 proclaim	,	proclamer	,	clamer	,	promulguer	,		,		,		,		,		,		,		,		
-promise	,	promettre	,	entreprendre	,	jurer	,	s’engager à	,		,		,		,		,		,		,		
+promise	,	promettre	,	jurer	,	s’engager à	,		,		,		,		,		,		,		,		
 protest	,	protester	,	s’opposer	,	s’indigner	,	se rebeller	,	se cabrer	,	s’insurger	,		,		,		,		,		
 prove	,	prouver	,	confirmer	,	attester	,	corroborer	,		,		,		,		,		,		,		
 punish	,	punir	,	pénaliser	,	sancionner	,	châtier	,	sévir	,		,		,		,		,		,		
@@ -163,7 +163,7 @@ ratify	,	entériner	,	valider	,	signer	,	approuver	,	homologuer	,		,		,		,		,		,
 rave	,	divaguer	,	délirer	,	radoter	,	extravaguer	,		,		,		,		,		,		,		
 reason	,	raisonner	,	déduire	,	inférer	,	extrapoler	,		,		,		,		,		,		,		
 record	,	enregistrer	,	consigner	,		,		,		,		,		,		,		,		,		
-recount	,	raconter	,	narrer	,	relater	,	retracer	,	chroniquer	,		,		,		,		,		,		
+recount	,	raconter	,	narrer	,	relater	,	retracer	,		,		,		,		,		,		,		
 reduce	,	réduire	,	diminuer	,		,		,		,		,		,		,		,		,		
 refuse	,	refuser	,	décliner	,	rejeter	,	nier	,	répudier	,	débouter	,		,		,		,		,		• débouter: for laws
 reiterate	,	réitérer	,	réaffirmer	,	rabâcher	,		,		,		,		,		,		,		,		
@@ -207,7 +207,7 @@ spread	,	répandre	,	propager	,	diffuser	,		,		,		,		,		,		,		,
 stammer	,	balbutier	,	bafouiller	,	bredouiller	,	bégayer	,		,		,		,		,		,		,		
 start	,	commencer	,	démarrer	,	amorcer	,	instaurer	,	entamer	,		,		,		,		,		,		• entamer: has the meaning of damage (confidence, determination)
 state	,	formuler	,	énoncer	,		,		,		,		,		,		,		,		,		
-stipulate	,	stipuler	,	énoncer	,	édicter	,	prévoir	,		,		,		,		,		,		,		
+stipulate	,	stipuler	,	édicter	,	prévoir	,		,		,		,		,		,		,		,		
 strive	,	s’efforcer	,	persévérer	,	s’obstiner	,	se démener	,	s’acharner	,	piocher	,	chiader	,	se décarcasser	,	s’évertuer	,	s’escrimer	,		• piocher & chiader: informal
 stroll	,	se promener	,	se balader	,	déambuler	,	flâner	,	s'épivarder	,		,		,		,		,		,		• s'épivarder: Canadian French
 struggle	,	lutter	,	ramer	,	peiner	,	se débattre	,	se démener	,		,		,		,		,		,		
